@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T00:22:48Z",
+  "generated": "2026-12-15T16:37:33Z",
   "image": "figcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.20.0",
       "arch": "aarch64",
-      "generated": "2026-12-14T00:21:48Z",
+      "generated": "2026-12-15T16:36:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
